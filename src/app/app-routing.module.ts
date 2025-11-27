@@ -25,6 +25,7 @@ export const routes: Routes = [
   {path: 'search', component: SearchComponent},
   //add the 'profile' route
   {path: '**', component: HomeComponent},
+  {path: 'profile', component: ProfileComponent}
 ];
 
 @NgModule({
